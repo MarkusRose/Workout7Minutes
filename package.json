@@ -31,9 +31,9 @@
     "@angular/platform-browser": "^22.3.3",
     "@angular/router": "^22.3.3",
     "@angular/service-worker": "^22.3.3",
-    "@ngrx/effects": "^21.1.0",
-    "@ngrx/store": "^21.1.0",
-    "npm": "^11.11.1",
+    "@ngrx/effects": "^22.0.1",
+    "@ngrx/store": "^22.0.1",
+    "npm": "^12.2.3",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
@@ -43,19 +43,11 @@
     "@angular/cli": "^22.3.1",
     "@angular/compiler-cli": "^22.3.3",
     "@tauri-apps/cli": "^2.11.1",
-    "@types/jasmine": "~5.1.0",
     "eslint-config-prettier": "^10.1.8",
     "http-server": "^14.1.1",
-    "istanbul-lib-instrument": "^6.0.3",
-    "jasmine-core": "~5.9.0",
-    "karma": "~6.4.0",
-    "karma-chrome-launcher": "~3.2.0",
-    "karma-coverage": "~2.2.0",
-    "karma-jasmine": "~5.1.0",
-    "karma-jasmine-html-reporter": "~2.1.0",
     "prettier": "^3.8.1",
     "prettier-plugin-organize-imports": "^4.3.0",
-    "typescript": "~6.0.3",
+    "typescript": "6.0",
     "vitest": "^5.0.0"
   }
 }
